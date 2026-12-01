@@ -46,7 +46,7 @@ footer{background:#1c2a30;color:#dfe8eb;padding:30px 0;text-align:center}footer 
 .tk span{direction:rtl;padding:0 22px;font-weight:700;color:#36515c;white-space:nowrap}
 .tk span::after{content:"·";margin-inline-start:44px;color:#8aa0a8}
 .ticker:hover .tk{animation-play-state:paused}
-@keyframes tk{to{transform:translateX(-50%)}}
+@keyframes tk{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 .reveal li{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in li{opacity:1;transform:none}
 .reveal.in li:nth-child(2){transition-delay:.1s}.reveal.in li:nth-child(3){transition-delay:.2s}.reveal.in li:nth-child(4){transition-delay:.3s}.reveal.in li:nth-child(5){transition-delay:.4s}.reveal.in li:nth-child(6){transition-delay:.5s}
