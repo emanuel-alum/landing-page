@@ -60,3 +60,12 @@ footer{background:#1c2a30;color:#dfe8eb;padding:30px 0;text-align:center}footer 
 .hero h1{text-align:center;font-size:1.3rem;line-height:1.25;margin-bottom:12px;text-shadow:0 1px 8px rgba(0,0,0,.5)}
 .hero .cta{gap:8px;flex-wrap:nowrap;justify-content:center}.hero .cta .btn{flex:1 1 0;max-width:none;min-height:40px;padding:8px 6px;font-size:.88rem;white-space:nowrap;display:flex;align-items:center;justify-content:center;border-radius:8px}
 }
+.hticker{display:none}
+@media(max-width:799px){
+.hticker{display:block;overflow:hidden;direction:ltr;margin:0 0 12px;padding:7px 0;border-top:1px solid rgba(255,255,255,.28);border-bottom:1px solid rgba(255,255,255,.28);background:rgba(20,34,40,.35)}
+.hk{display:flex;width:max-content;animation:tk 22s linear infinite}
+.hk span{direction:rtl;white-space:nowrap;color:#fff;font-size:.95rem;font-weight:600;padding:0 14px}
+.hk span::after{content:"\00b7";margin-inline-start:28px;color:#ffd24d}
+}
+@media(prefers-reduced-motion:reduce){.hk{animation:none}}
+@media(max-width:799px){.hero-in{min-width:0;width:100%;box-sizing:border-box}.hticker{width:100%;box-sizing:border-box}}
