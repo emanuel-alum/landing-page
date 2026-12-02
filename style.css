@@ -69,7 +69,7 @@ footer{background:#1c2a30;color:#dfe8eb;padding:30px 0;text-align:center}footer 
 }
 @media(prefers-reduced-motion:reduce){.hk{animation:none}}
 @media(max-width:799px){.hero-in{min-width:0;width:100%;box-sizing:border-box}.hticker{width:100%;box-sizing:border-box}}
-
+@media(min-width:800px){
 .hero{min-height:min(calc(100vh - 70px),780px);max-height:820px;align-items:flex-end}
 .hero::before{background:linear-gradient(0deg,rgba(20,34,40,.78) 0,rgba(20,34,40,.35) 24%,rgba(20,34,40,0) 46%)}
 .hero-in{padding-top:40px;padding-bottom:44px;text-align:center}
